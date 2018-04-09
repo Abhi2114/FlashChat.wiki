@@ -28,4 +28,4 @@ This class is implemented in a way that makes scrolling through messages a breez
 The LayoutInflater takes the layout XML-file(chat_msg_row.xml) and creates different View-objects from its contents. In this project, it consists of a LinearLayout that contains two Text Views, one for the author-name and the other for the body of the message.
 The great thing about this method is that it reuses Views. When a View is scrolled so that is no longer visible, it can be used for one of the new Views appearing. If it is null it means that there is no View that can be recycled and we have to create a new one. This recycling ensures that Views are preserved in memory and are not being destroyed and recreated all the time, which makes the scrolling seamless, only the content of the View needs to be changed.
 
-After that, depending on the author name of the message, it gravitates to the left or to the right.
+After that, depending on the author name of the message, it gravitates to the left or to the right of the screen.
